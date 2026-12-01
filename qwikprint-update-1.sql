@@ -63,3 +63,27 @@ update profiles set name = 'Pranav S' where lower(email) = 'pranav.s@qwikprint.i
 
 -- Check
 select email, name, role from profiles order by role, email;
+
+-- QwikPrint update 2: run ONCE in Supabase > SQL Editor. Keeps all existing orders.
+-- Adds "number of machines". Existing orders are set to 1 machine.
+
+alter table orders add column if not exists machines int not null default 1;
+
+alter table orders
+  drop constraint if exists machines_ok,
+  drop constraint if exists adv_sum,
+  drop constraint if exists fixed_prices;
+
+alter table orders
+  add constraint machines_ok check (machines >= 1),
+  -- the ₹50,000 advance applies to each machine
+  add constraint adv_sum check (50000 * machines + pre + post = total),
+  add constraint fixed_prices check (
+    model = 'Custom'
+    or (model = 'MINI' and total = 165000 * machines and pre = 115000 * machines and post = 0)
+    or (model = 'PRO'  and total = 350000 * machines and pre = 250000 * machines and post = 50000 * machines)
+    or (model = 'Lite' and total = 250000 * machines and pre = 150000 * machines and post = 50000 * machines));
+
+-- Check
+select id, franchise, model, machines, total, paid from orders order by id;
+
