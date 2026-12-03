@@ -1,10 +1,10 @@
 -- QwikPrint update 1: run ONCE in Supabase > SQL Editor. Keeps all your existing orders and logins.
 
-alter table orders
-  add column if not exists paid int not null default 50000,
-  add column if not exists status text not null default 'Order received',
-  add column if not exists incentive text not null default 'Pending',
-  add column if not exists install_date date;
+-- alter table orders
+--   add column if not exists paid int not null default 50000,
+--   add column if not exists status text not null default 'Order received',
+--   add column if not exists incentive text not null default 'Pending',
+--   add column if not exists install_date date;
 
 -- Move the old checkbox data into the new columns, then remove the checkboxes
 do $$ begin
@@ -64,7 +64,7 @@ update profiles set name = 'Pranav S' where lower(email) = 'pranav.s@qwikprint.i
 -- Check
 select email, name, role from profiles order by role, email;
 
--- QwikPrint update 2: run ONCE in Supabase > SQL Editor. Keeps all existing orders.
+-- update 2: run ONCE in Supabase > SQL Editor. Keeps all existing orders.
 -- Adds "number of machines". Existing orders are set to 1 machine.
 
 alter table orders add column if not exists machines int not null default 1;
@@ -86,4 +86,3 @@ alter table orders
 
 -- Check
 select id, franchise, model, machines, total, paid from orders order by id;
-
