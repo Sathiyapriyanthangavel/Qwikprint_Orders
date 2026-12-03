@@ -159,6 +159,64 @@ label textarea{font-weight:500}
 .dg b{display:block;color:var(--ink);font-weight:700;margin-top:2px}
 .note{white-space:pre-wrap;word-break:break-word;background:#f6faf8;border:1px solid var(--ln);border-radius:14px;padding:14px;margin-top:8px}
 .mf{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.ph{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.ph button{display:inline-flex;align-items:center;gap:8px}
+.bt{height:8px;border-radius:99px;background:#e3ede7;overflow:hidden;position:relative}
+.bt.big{height:10px}
+.bt i{display:block;height:100%;background:var(--g);border-radius:99px}
+.bt i.vl{background:#bfe8d0}
+.bt.stk i.pd{position:absolute;left:0;top:0}
+.dg2{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;align-items:start}
+.col6{display:flex;gap:14px;height:200px;margin-top:8px}
+.cb{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;height:100%}
+.cb b{color:var(--ink);font-size:.9rem}.cb span{color:var(--mu);font-size:.78rem;font-weight:600}
+.bw{flex:1;width:100%;display:flex;align-items:flex-end;justify-content:center}
+.bw i{display:block;width:100%;max-width:48px;background:var(--g);border-radius:12px 12px 4px 4px;min-height:4px}
+.pr{display:grid;grid-template-columns:150px 1fr 34px;gap:12px;align-items:center;margin-bottom:14px}
+.pr b{text-align:right;color:var(--ink)}
+.tb .seg{margin:0}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.oc{border:1px solid var(--ln);border-radius:18px;padding:16px;background:#fff;cursor:pointer;transition:.15s}
+.oc:hover{border-color:var(--g);box-shadow:0 10px 28px rgba(6,163,87,.12)}
+.oh{display:flex;justify-content:space-between;align-items:center}
+.oc h4{margin:4px 0 0;font-size:1.05rem;color:var(--ink);letter-spacing:-.01em}
+.om{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}
+.of{display:flex;justify-content:space-between;gap:8px;margin-top:10px;font-size:.84rem;color:var(--mu)}
+.of b{display:block;font-size:1rem}
+.oc .il{margin-top:12px}
+.oc2{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.nl{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+.nl .card{margin-bottom:0}
+.sums{position:sticky;top:12px;background:var(--gt);border-color:#cfe9d9}
+.sr{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #cfe9d9}
+.sr:last-child{border-bottom:0}
+.sr span{color:var(--mu);font-weight:600}.sr b{color:var(--ink)}
+.bars{margin-bottom:20px}
+.br{display:grid;grid-template-columns:120px 1fr 110px;gap:12px;align-items:center;margin-bottom:12px;font-size:.88rem}
+.br span{font-weight:700;color:var(--ink)}.br b{text-align:right}
+.lgd{font-size:.78rem;color:var(--mu);margin:0 0 14px}
+.ug{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.uc{border:1px solid var(--ln);border-radius:18px;padding:16px}
+.uh{display:flex;gap:12px;align-items:center}
+.uh input{padding:7px 10px;font-weight:700;width:100%;margin-bottom:2px}
+.ub{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:12px 0}
+.sp2{display:grid;grid-template-columns:1.05fr 1fr;min-height:100vh}
+.hero2{position:relative;overflow:hidden;background:linear-gradient(150deg,#08b25f,#04683a);color:#fff;display:flex;align-items:center;padding:48px}
+.h2in{position:relative;z-index:1;max-width:470px}
+.hero2 .lg svg{height:38px;width:auto;filter:brightness(0) invert(1);display:block;margin-bottom:60px}
+.hero2 h1{color:#fff;font-size:clamp(2rem,4vw,3.3rem);line-height:1.05;font-weight:800;letter-spacing:-.045em}
+.hero2 h1 span{display:block;color:#b9f5d2}
+.hero2 ul{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:14px}
+.hero2 li{display:flex;gap:12px;align-items:center;font-weight:600}
+.hero2 li i{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;flex:none}
+.hero2 li svg{width:16px;height:16px}
+.wm{position:absolute;right:-100px;bottom:-120px;width:460px;opacity:.12}
+.wm svg{width:100%;height:auto;filter:brightness(0) invert(1);display:block}
+.fm2{display:flex;align-items:center;justify-content:center;padding:32px}
+.fi{width:100%;max-width:420px}
+.wt{font-size:1.6rem;font-weight:800;letter-spacing:-.03em}
+@media (max-width:1100px){.nl{grid-template-columns:1fr}.sums{position:static}.dg2{grid-template-columns:1fr}}
+@media (max-width:880px){.sp2{grid-template-columns:1fr}.hero2{padding:28px}.hero2 .lg svg{margin-bottom:26px}.hero2 ul,.wm{display:none}.br{grid-template-columns:90px 1fr 90px}}
 @media (prefers-reduced-motion:reduce){.ld.on .ldg,.ld.on .ldk{animation:none}}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
@@ -176,7 +234,7 @@ const SUPABASE_KEY="sb_publishable_NqCfZgUIZJtuijbgsX9veQ_P4qi2k58";
 const LOGO_FULL=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1496 349"><path fill="#00961a" d="M0 0 C7.5 4.2 12.3 8.8 15.1 17.2 C16.3 34.2 16.3 34.2 11.1 41.2 C10.6 42.1 10 43 9.4 43.9 C3.5 50 -2.6 52.3 -11 52.6 C-18.7 52.5 -24.2 50.5 -29.9 45.4 C-35.1 39.8 -39.4 33.2 -40 25.4 C-39.4 17.1 -35 9.3 -29.2 3.6 C-20.3 -3.4 -10.2 -5.1 0 0 Z "  transform="translate(1170.8671875,11.80859375)"/><path fill="#00961a" d="M0 0 C0.7 0 1.4 0 2.1 0 C11.3 0.3 19.3 1.8 28 5 C29.2 5.4 30.4 5.9 31.6 6.3 C48 12.5 61.5 21 75 32 C75.6 32.4 76.1 32.9 76.7 33.3 C96.7 49.5 112.3 78.7 115.7 104.2 C115.8 105.1 115.9 106 116 107 C116.1 108 116.2 108.9 116.3 109.9 C119.7 145.6 119.7 145.6 113 158 C109.8 159.6 107.4 159.9 104 159 C100.3 156.4 97.2 153.2 94 150 C93.6 149.6 93.6 149.6 91.4 147.5 C87.8 144 84.3 140.4 81.1 136.6 C75.3 129.9 68.8 123.7 62.5 117.5 C47.7 102.9 47.7 102.9 42.4 96.6 C32.4 85.1 19.1 74.6 3.5 73.1 C-16.5 72.1 -31.4 73.6 -47 87 C-47.6 87.5 -48.3 88 -48.9 88.5 C-58.6 96.9 -66 114.8 -67.2 127.4 C-67.7 144.8 -58.4 162.4 -47 175 C-46.1 176 -45.3 177 -44.4 178 C-38.2 184.7 -31.9 191.2 -25.3 197.6 C-22.3 200.6 -19.5 203.6 -16.8 206.8 C-13.1 210.9 -9.3 214.8 -5.4 218.6 C-4 220 -2.6 221.4 -1.2 222.8 C1.1 225 3.3 227.2 5.5 229.4 C7.6 231.5 9.8 233.7 12 235.8 C12.3 236.1 12.3 236.1 14 237.8 C21.5 245.2 21.5 245.2 22.5 250.6 C22 253 22 253 19.8 255.2 C14.5 258.6 8.8 258.2 2.7 258.2 C2.2 258.2 2.2 258.2 -0.1 258.2 C-2 258.2 -3.9 258.2 -5.8 258.2 C-8.7 258.2 -11.5 258.2 -14.4 258.2 C-16.3 258.2 -18.2 258.2 -20 258.2 C-20.9 258.2 -21.7 258.2 -22.6 258.3 C-33.6 258.2 -43 255.2 -53 250.9 C-54.3 250.3 -55.7 249.7 -57.1 249.1 C-68.7 244.3 -78.3 238 -88 230 C-88.5 229.6 -89.1 229.1 -89.6 228.7 C-96.6 222.8 -102.5 216.3 -108 209 C-108.7 208.2 -109.3 207.3 -110 206.5 C-131.8 178.1 -137 143.1 -133.4 108.2 C-127.5 73.3 -108 42.6 -79.4 22 C-55 5 -29.2 -0.6 0 0 Z "  transform="translate(142,22)"/><path fill="#00961a" d="M0 0 C0.6 -0 0.6 -0 3.7 -0 C4.9 -0 6 -0.1 7.2 -0.1 C8.3 -0.1 9.4 -0.1 10.5 -0.1 C14.2 0.4 16.5 1.3 19.6 3.3 C22.3 7.4 22.9 10.7 23 15.6 C23 16.8 23 17.9 23 19.1 C23.1 21.6 23.1 24 23.1 26.5 C23.1 27.7 23.1 28.8 23.2 30 C23.2 31.1 23.2 32.2 23.2 33.2 C23.7 37.8 25.4 41.1 28.6 44.3 C31.5 45.3 34.3 45.5 37.3 45.5 C37.8 45.5 37.8 45.5 40.1 45.6 C42 45.7 43.9 45.7 45.8 45.7 C52 46 56.9 46.5 61.4 51.2 C63.9 55.6 63.7 59.8 63.8 64.8 C63.8 66 63.8 67.3 63.8 68.7 C63.5 73.6 62.7 76.2 59.1 79.6 C55.5 82.1 52.7 82.4 48.4 82.5 C47.4 82.6 46.4 82.6 45.4 82.6 C43.3 82.7 41.1 82.7 39 82.7 C29.2 83 29.2 83 25.6 86.3 C23 90 23.3 93.9 23.3 98.2 C23.3 98.6 23.3 98.6 23.3 100.7 C23.3 103.3 23.3 105.9 23.3 108.5 C23.3 110.4 23.3 112.2 23.2 114 C23.2 117.9 23.2 121.7 23.2 125.6 C23.3 130.5 23.2 135.4 23.2 140.3 C23.2 144.1 23.2 147.9 23.2 151.7 C23.2 153.5 23.2 155.3 23.2 157.1 C23.1 177.9 23.1 177.9 28.4 184.7 C28.7 184.9 28.7 184.9 30.4 186.2 C31 186.8 31.7 187.3 32.3 187.9 C37.5 191.1 42.5 191.6 48.4 191.8 C54.4 192 59.3 192.3 64.6 195.3 C67.9 200.4 68 204.9 67.9 210.8 C67.9 211.6 68 212.5 68 213.3 C67.9 220 66.6 224.2 61.8 229.1 C51.7 236 36 234.5 24.4 233 C20.5 232.3 17.1 230.9 13.6 229.3 C12.4 228.8 11.2 228.3 10 227.8 C-2.5 222.2 -13.4 213.2 -18.7 200.2 C-22.7 187.8 -22.7 174.9 -22.8 162 C-22.8 159.2 -22.8 156.4 -22.8 153.6 C-22.9 146.7 -22.9 139.7 -23 132.8 C-23 126.9 -23 121 -23.1 115.1 C-23.1 112.3 -23.1 109.6 -23.1 106.8 C-23.1 105.1 -23.1 103.5 -23.2 101.8 C-23.1 101 -23.1 100.3 -23.1 99.5 C-23.2 94.7 -23.8 90.8 -25.4 86.3 C-30.3 82.8 -35.7 82.7 -41.5 82.3 C-47.1 81.8 -49.6 80.3 -53.4 76.3 C-54.7 73.4 -54.5 70.5 -54.4 67.3 C-54.4 66.2 -54.4 65.2 -54.4 64.1 C-53.9 52.9 -53.9 52.9 -49.4 48.3 C-44.2 45.7 -38.7 45.6 -32.9 45.1 C-29 44.2 -27.8 43.5 -25.4 40.3 C-23.8 36.1 -23.2 32.5 -23.2 28 C-23.1 26.8 -23.1 25.6 -23.1 24.4 C-23.1 22 -23.1 19.5 -23 17.1 C-23 15.9 -23 14.7 -23 13.5 C-23 13 -23 13 -23 10.3 C-22.3 6.6 -21.1 4.9 -18.4 2.3 C-12.7 -0.8 -6.3 -0 0 0 Z "  transform="translate(1420.4375,45.6875)"/><path fill="#00961a" d="M0 0 C15 10.1 26.6 26 31.8 43.3 C32 43.9 32.2 44.6 32.4 45.2 C32.8 46.6 33.2 47.9 33.6 49.3 C34 50.8 34.5 52.3 35 53.7 C38.1 63.2 37.8 72.9 37.8 82.8 C37.8 83.7 37.8 84.7 37.8 85.6 C37.8 99.3 36.8 111.6 31.2 124.3 C30.1 126.7 29.1 129.2 28.2 131.7 C24.1 142 17 150.6 9.2 158.5 C8.5 159.2 7.8 159.9 7.1 160.6 C-7.5 174.7 -27.6 180 -47.3 179.8 C-53.7 179.5 -59 178.2 -64.8 175.5 C-65.9 175 -67.1 174.5 -68.3 173.9 C-75.2 170.8 -80.8 167 -86.6 162.1 C-89.7 159.8 -92 159.5 -95.8 159.5 C-98 163.1 -98.1 166.1 -98.1 170.3 C-98.1 170.6 -98.1 170.6 -98.1 172.3 C-98.1 173.8 -98.1 175.2 -98.1 176.7 C-98.1 179 -98.1 181.3 -98.1 183.6 C-98.2 190.2 -98.2 196.8 -98.3 203.3 C-98.3 207.4 -98.3 211.4 -98.3 215.4 C-98.4 217 -98.4 218.5 -98.4 220 C-98.4 222.2 -98.4 224.3 -98.4 226.4 C-98.4 227.1 -98.4 227.1 -98.4 230.1 C-98.8 233.9 -99.8 236.3 -101.8 239.5 C-106 242.3 -109.3 242.9 -114.3 242.9 C-114.9 242.9 -114.9 242.9 -118 242.9 C-118.6 242.9 -118.6 242.9 -121.8 242.9 C-123.1 242.9 -124.3 242.9 -125.6 242.9 C-126.8 242.9 -128 242.9 -129.3 242.9 C-129.9 242.9 -129.9 242.9 -132.6 242.9 C-137.5 242.3 -141.7 240.4 -144.8 236.5 C-145.7 233.7 -146 231.8 -146 228.9 C-146 227.9 -146 227 -146.1 226 C-146.1 224.9 -146.1 223.8 -146.1 222.8 C-146.1 221.6 -146.2 220.5 -146.2 219.3 C-146.3 215.5 -146.3 211.7 -146.4 207.9 C-146.4 206.5 -146.4 205.1 -146.4 203.8 C-147 169.1 -146.9 134.5 -146.8 99.8 C-146.7 89.1 -146.7 78.4 -146.7 67.6 C-146.6 59.9 -146.6 52.2 -146.6 44.5 C-146.6 40 -146.5 35.4 -146.5 30.9 C-146.5 26.7 -146.5 22.4 -146.5 18.2 C-146.5 16.7 -146.5 15.1 -146.5 13.6 C-146.5 0.5 -146.5 0.5 -143.4 -3.4 C-136.8 -8.7 -130 -7.8 -121.9 -7.8 C-121.2 -7.8 -121.2 -7.8 -118 -7.9 C-117.4 -7.9 -117.4 -7.9 -114.3 -7.9 C-113.8 -7.9 -113.8 -7.9 -111 -7.9 C-107.3 -7.5 -104.9 -6.4 -101.8 -4.5 C-100.1 -2.1 -100.1 -2.1 -98.9 0.5 C-98.5 1.4 -98.1 2.3 -97.7 3.2 C-96.8 5.5 -96.8 5.5 -96.8 7.5 C-91.2 7.1 -88.5 5.9 -84.4 2.2 C-60.7 -19.2 -25.6 -16.1 0 0 Z M-87.4 43.7 C-90.7 47.5 -92.4 50.7 -93.8 55.5 C-93.9 55.8 -93.9 55.8 -94.4 57.4 C-101.4 79.1 -99.7 97.4 -90.5 118.2 C-85.4 127.3 -77.3 133.5 -67.8 137.5 C-55.8 140.8 -43.2 138.9 -32.4 133.2 C-22.9 127.6 -15.9 118 -12.8 107.5 C-8.7 86.8 -8.4 63.8 -19.8 45.5 C-25.4 37.4 -34.1 29.9 -43.8 27.5 C-46.7 27.2 -49.7 27.2 -52.6 27.2 C-53.4 27.2 -54.2 27.3 -55 27.3 C-69.8 27.5 -77.4 33.1 -87.4 43.7 Z "  transform="translate(956.800537109375,99.513671875)"/><path fill="#00961a" d="M0 0 C0.8 -0 1.6 -0.1 2.4 -0.1 C8.1 -0.2 11.6 0.7 16.2 4.3 C20.1 11.2 19.6 18.3 19.5 26 C19.5 27.2 19.5 28.4 19.5 29.7 C19.4 41.7 19.4 41.7 15.3 46.6 C10.7 49.2 6.3 48.9 1.1 48.9 C-12.9 49.2 -23.8 50.8 -34.4 60.4 C-46.7 73.4 -46.1 91 -46.1 107.7 C-46.1 110.6 -46.1 113.4 -46.2 116.2 C-46.2 124.3 -46.2 132.4 -46.3 140.5 C-46.3 145.4 -46.3 150.4 -46.4 155.3 C-46.4 157.2 -46.4 159.1 -46.4 161 C-46.4 163.6 -46.4 166.2 -46.4 168.9 C-46.4 169.6 -46.4 170.4 -46.4 171.2 C-46.5 176 -47.2 179.3 -49.8 183.3 C-54.1 186.2 -57.6 186.7 -62.8 186.7 C-64.1 186.7 -65.4 186.7 -66.8 186.7 C-67.1 186.7 -67.1 186.7 -68.8 186.7 C-70.9 186.7 -72.9 186.7 -75 186.7 C-75.7 186.7 -75.7 186.7 -79 186.7 C-80.2 186.7 -81.4 186.7 -82.6 186.7 C-87 186.2 -89.4 184.6 -92.6 181.6 C-94.3 178.4 -94.3 175.5 -94.3 172 C-94.3 171.6 -94.3 171.6 -94.4 169.7 C-94.4 167.2 -94.5 164.6 -94.5 162 C-94.5 160.1 -94.6 158.2 -94.6 156.4 C-95.1 126.7 -95 97.1 -94.8 67.4 C-94.8 65.4 -94.8 63.3 -94.8 61.2 C-94.8 53.7 -94.7 46.1 -94.6 38.6 C-94.6 36.4 -94.6 34.2 -94.5 31.9 C-94.5 28.9 -94.5 25.8 -94.4 22.8 C-94.4 21.9 -94.4 21 -94.4 20.1 C-94.3 14.8 -93.5 11.5 -89.8 7.3 C-84.2 4.1 -77.7 5 -71.4 5 C-70.8 5 -70.8 5 -67.8 5 C-61.4 4.9 -56.3 5 -50.8 8.3 C-48.8 10.3 -47.3 12.4 -45.6 14.7 C-43.8 16.3 -43.8 16.3 -41.4 16.8 C-37.9 16.1 -36.5 14.6 -33.9 12.2 C-24.4 3.9 -12.5 0.2 0 0 Z "  transform="translate(1102.8125,86.6875)"/><path fill="#00961a" d="M0 0 C1.5 1 3 2 4.5 3.1 C5.2 3.7 6 4.2 6.8 4.8 C11.7 8.8 15.3 13.4 18.9 18.6 C19.3 19.2 19.7 19.9 20.1 20.5 C25 28 27 35.2 27.7 44 C27.7 44.9 27.8 45.9 27.9 46.9 C28.8 58.7 28.8 70.5 28.8 82.3 C28.8 84.7 28.8 87.2 28.8 89.6 C28.8 94.7 28.8 99.8 28.8 104.8 C28.8 111.3 28.8 117.8 28.9 124.3 C28.9 129.3 28.9 134.3 28.9 139.3 C28.9 141.7 28.9 144.1 28.9 146.5 C28.9 149.8 28.9 153.2 28.9 156.5 C28.9 157.5 28.9 158.4 28.9 159.5 C28.9 165.1 28.3 169.2 25.5 174.1 C21.4 176.9 18.1 177.5 13.2 177.5 C12 177.5 10.9 177.5 9.7 177.5 C8.5 177.5 7.2 177.5 6 177.5 C5.4 177.5 5.4 177.5 2.3 177.5 C1.2 177.5 -0 177.5 -1.2 177.5 C-2.3 177.5 -3.3 177.5 -4.4 177.5 C-8.8 177 -12.2 175.4 -15.3 172.3 C-18.3 166.8 -17.6 160.2 -17.6 154.1 C-17.6 153.1 -17.6 152.1 -17.7 151.1 C-17.7 148.9 -17.7 146.8 -17.7 144.6 C-17.7 141.2 -17.7 137.8 -17.7 134.3 C-17.8 124.6 -17.8 114.9 -17.8 105.1 C-17.8 99.2 -17.9 93.2 -17.9 87.3 C-17.9 85 -17.9 82.7 -17.9 80.5 C-17.9 63.7 -18.5 49.4 -30.8 36.8 C-39.7 31.4 -49.2 31.1 -59.2 32.8 C-68 35.1 -72.6 40.9 -77 48.4 C-81.6 56.8 -82.6 63.8 -82.7 73.1 C-82.7 74.1 -82.7 75.1 -82.7 76.2 C-82.7 78.3 -82.7 80.5 -82.7 82.7 C-82.7 86.1 -82.7 89.6 -82.8 93 C-82.8 102.8 -82.9 112.6 -82.9 122.4 C-82.9 128.4 -83 134.4 -83 140.4 C-83 142.7 -83 145 -83 147.3 C-83 150.5 -83.1 153.7 -83.1 156.9 C-83.1 157.8 -83.1 158.7 -83.1 159.7 C-83.1 165.3 -83.8 169.2 -86.5 174.1 C-90.6 176.9 -93.9 177.5 -98.7 177.5 C-99.3 177.5 -99.3 177.5 -102.3 177.5 C-102.9 177.5 -102.9 177.5 -105.9 177.5 C-107.1 177.5 -108.3 177.5 -109.6 177.5 C-121.5 177.5 -121.5 177.5 -126.5 174.1 C-129 169.3 -129.9 165.7 -129.9 160.3 C-129.9 159.6 -129.9 158.9 -129.9 158.3 C-129.9 156.1 -129.9 153.9 -129.9 151.8 C-129.9 150.2 -129.9 148.6 -129.9 147.1 C-129.9 142.8 -129.9 138.6 -129.9 134.3 C-129.9 129.9 -129.9 125.4 -129.9 121 C-129.9 113.5 -129.9 106.1 -129.9 98.6 C-129.9 90 -129.9 81.4 -129.9 72.8 C-129.9 65.4 -129.9 58 -129.9 50.5 C-129.9 46.1 -129.9 41.7 -129.9 37.3 C-129.9 33.1 -129.9 29 -129.9 24.8 C-129.9 23.3 -129.9 21.8 -129.9 20.2 C-129.9 18.2 -129.9 16.1 -129.9 14 C-129.9 12.8 -129.9 11.7 -129.9 10.5 C-129.3 5.7 -128.1 1.6 -124.6 -1.8 C-118.9 -4.8 -112.4 -4.1 -106.1 -4.1 C-105 -4.1 -103.9 -4.2 -102.7 -4.2 C-92.4 -4.2 -92.4 -4.2 -87.5 -0.9 C-85.4 1.4 -84.3 3.5 -83 6.3 C-81.5 9.1 -81.5 9.1 -78.5 10.1 C-74.6 8.2 -71.5 6.2 -68.4 3.2 C-64.3 -0.3 -59.8 -2.2 -54.8 -4.2 C-54.4 -4.4 -54.4 -4.4 -52.3 -5.2 C-34.3 -12.5 -16.6 -9.3 0 0 Z "  transform="translate(1334.5,95.875)"/><path fill="#00961a" d="M0 0 C1.1 -0 2.3 -0 3.5 -0.1 C16.5 -0.1 16.5 -0.1 21.1 4.4 C23.5 9.3 24.4 12.8 24.4 18.3 C24.4 18.6 24.4 18.6 24.5 20.3 C24.5 22.5 24.5 24.6 24.5 26.8 C24.5 28.4 24.5 30 24.5 31.5 C24.5 35.8 24.5 40 24.5 44.3 C24.5 48.7 24.5 53.2 24.5 57.6 C24.5 65.1 24.5 72.5 24.5 80 C24.4 88.6 24.4 97.2 24.5 105.9 C24.5 113.3 24.5 120.7 24.5 128.1 C24.5 132.5 24.5 137 24.5 141.4 C24.5 145.5 24.5 149.7 24.5 153.9 C24.5 155.4 24.5 156.9 24.5 158.4 C24.5 160.5 24.5 162.6 24.4 164.7 C24.4 165.9 24.4 167 24.4 168.2 C23.9 172.8 22.5 176.2 19.1 179.2 C13.4 182.6 6.7 181.7 0.2 181.7 C-0.4 181.7 -0.4 181.7 -3.6 181.8 C-4.8 181.8 -6.1 181.8 -7.3 181.8 C-8.5 181.8 -9.6 181.8 -10.7 181.8 C-14.5 181.4 -16.8 180.6 -19.9 178.4 C-22.6 174 -23.3 170.7 -23.3 165.6 C-23.3 165 -23.3 164.3 -23.3 163.6 C-23.3 161.4 -23.3 159.2 -23.3 157 C-23.3 155.4 -23.3 153.8 -23.3 152.2 C-23.4 147.9 -23.3 143.6 -23.3 139.3 C-23.3 134.8 -23.3 130.3 -23.3 125.8 C-23.4 118.3 -23.3 110.7 -23.3 103.2 C-23.3 94.4 -23.3 85.7 -23.3 77 C-23.3 69.4 -23.3 61.9 -23.3 54.4 C-23.3 50 -23.3 45.5 -23.3 41 C-23.4 36.8 -23.3 32.6 -23.3 28.4 C-23.3 26.8 -23.3 25.3 -23.3 23.7 C-23.3 21.6 -23.3 19.5 -23.3 17.4 C-23.3 16.2 -23.3 15 -23.3 13.8 C-22.9 9.7 -21.8 7.1 -19.9 3.4 C-13.9 -0.6 -7.1 -0 0 0 Z "  transform="translate(1158.9375,91.5625)"/><path fill="#221f1f" d="M0 0 C5.3 4.9 7.7 9.5 8.2 16.8 C8.5 24.6 7.9 30.6 2.6 36.8 C2.2 37.1 2.2 37.1 0 39 C-0.8 39.7 -1.6 40.4 -2.5 41.2 C-8.4 45.4 -14 45.6 -21 45 C-27.6 43.7 -32.5 39.9 -37 35 C-41.1 28.3 -42.3 20.5 -40.5 12.9 C-37.9 5 -33.4 0.9 -26.4 -3 C-18.2 -6.4 -7.3 -5 0 0 Z "  transform="translate(602,17)"/><path fill="#221f1f" d="M0 0 C1.1 -0 2.2 -0 3.3 -0.1 C13.7 -0.1 13.7 -0.1 18.1 3.2 C22.1 8.9 21.6 14.9 21.5 21.5 C21.5 22.1 21.5 22.1 21.6 25.2 C21.6 28.6 21.6 32 21.6 35.3 C21.6 38.9 21.6 42.4 21.6 45.9 C21.7 52.6 21.7 59.3 21.7 66 C21.8 77.9 21.8 89.9 21.9 101.9 C21.9 106.1 21.9 110.2 21.9 114.4 C21.9 117.7 22 120.9 22 124.1 C22 125.3 22 126.4 22 127.6 C22 128.7 22 129.8 22 130.9 C22 131.8 22 132.7 22 133.7 C22.1 136.3 22.5 138.7 23.1 141.2 C29.4 141.8 29.4 141.8 32.7 139.2 C33.4 138.3 34.2 137.4 35 136.4 C35.2 136.2 35.2 136.2 36.3 134.9 C37.6 133.4 38.9 131.8 40.1 130.2 C45.4 123.7 50.7 117.5 56.8 111.7 C60.5 108 63.8 104.1 67 99.9 C69.6 96.6 72.3 93.5 75.1 90.4 C75.6 89.8 76.1 89.3 76.6 88.7 C81.3 83.5 85.6 80.6 92.8 79.9 C96.4 79.8 100 79.8 103.6 79.8 C105.9 79.9 108.2 79.9 110.4 79.9 C122.8 80 122.8 80 126.1 82.2 C127.1 84.5 127.1 84.5 127.1 87.2 C124.2 92.2 120.6 96.1 116.6 100.2 C112 105.1 107.5 110.1 103.2 115.2 C97.6 121.9 91.6 128.2 85.6 134.5 C82 138.4 78.5 142.2 75 146.2 C73.8 147.5 72.5 148.8 71.2 150.1 C68.5 152.9 66.7 155.3 66.1 159.3 C66.9 169.5 78.3 179.7 84.6 187 C87.5 190.6 90.1 194.5 92.7 198.4 C96.3 203.8 100.2 208.7 104.7 213.5 C109.7 219.1 114 225.2 118.5 231.1 C120 233.1 121.6 235.1 123.1 237.1 C123.6 237.6 124.1 238.2 124.5 238.8 C125.8 240.4 127 242 128.3 243.5 C130.1 246.3 130.9 248 131.1 251.2 C129.4 254.4 128.6 255.1 125.1 256.2 C120.6 256.5 116.1 256.5 111.6 256.5 C109.4 256.5 107.2 256.5 105 256.6 C103.5 256.6 102.1 256.6 100.7 256.6 C99.4 256.6 98.1 256.6 96.8 256.6 C87 255.7 82 249.4 75.9 242.2 C75.5 241.7 75 241.1 74.5 240.5 C70.3 235.6 66.4 230.5 62.5 225.3 C60.4 222.5 58.2 219.8 56 217.1 C53.3 213.8 50.8 210.4 48.3 206.9 C45.2 202.6 41.8 198.4 38.4 194.3 C37.9 193.8 37.5 193.2 37 192.7 C31.7 186.5 31.7 186.5 29.1 184.2 C25.9 184 25.9 184 23.1 184.2 C22.3 187.9 22 191.3 22 195 C22 195.6 22 195.6 21.9 198.5 C21.9 199.1 21.9 199.1 21.9 202.2 C21.9 204.8 21.9 207.4 21.8 210 C21.8 214.1 21.7 218.2 21.7 222.3 C21.7 226.2 21.7 230.2 21.6 234.2 C21.6 235.4 21.6 236.6 21.6 237.9 C21.4 248.6 21.4 248.6 18.1 253.2 C12.8 257.3 6.6 256.7 0.1 256.6 C-0.4 256.6 -0.4 256.6 -3.1 256.7 C-9.6 256.6 -14.5 256.4 -19.5 251.7 C-21.7 247.8 -21.3 244 -21.3 239.6 C-21.3 238.6 -21.3 237.6 -21.3 236.6 C-21.3 233.3 -21.3 230 -21.3 226.7 C-21.3 224.3 -21.3 221.9 -21.3 219.6 C-21.3 213.8 -21.3 208 -21.3 202.2 C-21.3 197.5 -21.3 192.8 -21.4 188.1 C-21.4 186.7 -21.4 185.4 -21.4 184 C-21.4 183.3 -21.4 182.7 -21.4 182 C-21.4 169.2 -21.4 156.5 -21.4 143.7 C-21.4 132 -21.4 120.4 -21.4 108.7 C-21.5 96.7 -21.5 84.7 -21.5 72.8 C-21.5 66 -21.5 59.3 -21.5 52.6 C-21.5 46.3 -21.5 39.9 -21.5 33.6 C-21.5 31.3 -21.5 29 -21.5 26.6 C-21.5 23.5 -21.5 20.3 -21.5 17.1 C-21.5 16.2 -21.5 15.3 -21.5 14.3 C-21.5 10 -21.2 7.1 -18.5 3.7 C-13.3 -1.2 -6.8 0 0 0 Z "  transform="translate(657.875,14.75)"/><path fill="#221f1f" d="M0 0 C1 0 2.1 0 3.2 0 C3.7 0 3.7 0 6.4 0.1 C7.5 0 8.6 0 9.7 0 C15.8 0.1 20.6 0.2 25.6 4 C27.9 7 28.9 10 29.9 13.6 C30.3 15.1 30.7 16.5 31.2 18 C31.4 18.7 31.6 19.5 31.8 20.2 C32.7 23.4 33.8 26.5 34.8 29.7 C37.5 38.2 39.7 46.9 41.9 55.6 C43.6 62.7 45.8 69.5 48.4 76.4 C50.8 82.9 52.7 89.3 53.9 96.2 C55.8 106 55.8 106 59.4 110.4 C62.5 111.5 62.5 111.5 65.4 111.4 C69 108.9 69.4 105.3 70.2 101.3 C71.6 95.3 73.3 89.4 75.3 83.6 C75.4 83.2 75.4 83.2 76.1 81.4 C76.6 79.9 77.1 78.4 77.6 76.9 C81.5 65.7 85.2 54.8 87.3 43.1 C88.2 37.9 89.9 33.4 92.1 28.5 C94.2 23.7 95.7 18.6 97.2 13.6 C98.9 8.2 100.6 3.8 105.9 1.1 C111.2 -0 116.5 -0 121.9 -0 C122.5 -0 122.5 -0 125.3 -0.1 C131.7 -0.1 135.7 -0 140.4 4.4 C146.4 11 148 19.6 150.1 28 C151.5 33.8 153.2 39.6 154.9 45.3 C155.2 46.3 155.5 47.3 155.8 48.3 C157.3 53.1 158.9 57.8 161.1 62.4 C163.5 67.8 164.6 73.3 165.8 79 C167.4 86.4 169.3 93.6 172 100.7 C172.3 101.4 172.6 102.2 172.9 103 C174.9 108.1 174.9 108.1 177.3 109.2 C180 109.4 181.2 108.9 183.4 107.4 C187 102.4 188.7 96.1 190.4 90.4 C190.7 89.5 190.9 88.7 191.2 87.9 C194.1 78.3 196.8 68.6 198.3 58.7 C199 54.6 200.3 51.2 202.1 47.4 C205.8 39.2 207.8 30.7 209.9 22 C214 5.3 214 5.3 218.7 1.6 C222 0.1 224.4 -0 228.1 -0 C229.4 -0 230.6 -0 231.9 -0 C233.3 -0 234.6 -0 235.9 -0 C237.3 -0 238.6 -0 239.9 -0 C240.6 -0 240.6 -0 243.8 -0 C244.4 -0 244.4 -0 247.3 -0 C250.9 0.4 252.8 0.9 255.4 3.4 C256.1 8.3 255.1 12.4 253.6 17 C253.3 18.3 252.9 19.5 252.5 20.8 C252.1 22.2 251.7 23.5 251.2 24.8 C250.8 26.2 250.4 27.5 250 28.9 C249.2 31.5 248.4 34.2 247.5 36.8 C246.6 39.7 245.7 42.6 244.9 45.5 C243.2 50.9 241.6 56.2 239.4 61.3 C237.7 65.4 236.7 69.5 235.8 73.9 C233.8 82.8 230.8 91.2 227.7 99.8 C225.6 105.9 223.6 111.9 222.2 118.1 C220.8 124 219 129.5 216.9 135.2 C214.5 141.9 212.5 148.7 210.4 155.5 C205.1 172.2 205.1 172.2 199.4 175.4 C194.3 177.1 188.8 176.6 183.4 176.6 C181.2 176.6 179.1 176.6 176.9 176.7 C175.5 176.7 174.2 176.7 172.8 176.7 C171.6 176.7 170.3 176.7 169 176.7 C164.4 176.3 160.1 175.2 156.9 171.6 C153.3 163.8 150.7 155.6 148.1 147.4 C146.9 143.7 145.6 140 144.2 136.4 C142.8 132.7 141.9 129 141.2 125.1 C139.4 116.7 136.7 108.7 133.9 100.6 C133.2 98.5 132.5 96.3 131.7 94.2 C131.3 92.8 130.8 91.4 130.3 90 C128.8 85.4 127.4 80.8 126.1 76.2 C125.4 74.4 125.4 74.4 123.4 72.4 C121.1 72.2 121.1 72.2 118.4 73.4 C113.7 80.9 111.5 89.8 109.5 98.3 C109.3 99 109.1 99.7 109 100.4 C108.5 102.3 108.1 104.2 107.7 106.1 C106.8 109.6 105.5 112.7 104.1 116 C101.2 122.7 99.2 129.7 97.4 136.8 C88.5 170.2 88.5 170.2 80.7 175.1 C75.2 177.2 69.3 176.8 63.5 176.8 C61.4 176.7 59.4 176.8 57.4 176.8 C44.1 176.7 44.1 176.7 39.4 173.4 C34.1 166.8 32.1 159.6 30.4 151.6 C28.6 144 26.7 136.9 23.8 129.8 C19.5 118.8 16 107.3 13.3 95.7 C12.2 91.1 10.9 86.9 9 82.6 C6.5 76.8 4.9 71 3.4 64.9 C1.8 58.8 0.2 52.8 -1.6 46.7 C-1.9 45.9 -2.1 45.1 -2.3 44.3 C-3.5 40.4 -4.8 36.6 -6.6 32.9 C-8.8 28.1 -9.9 23.3 -10.9 18.1 C-11.1 17.2 -11.3 16.4 -11.5 15.5 C-12.2 11.9 -12.7 9.1 -12 5.4 C-9 1 -5.1 -0 0 0 Z "  transform="translate(291.5625,94.63671875)"/><path fill="#221f1f" d="M0 0 C1.2 -0 2.4 -0 3.6 -0 C4.2 -0 4.2 -0 7.2 0 C7.9 0 7.9 0 10.9 -0 C11.5 -0 11.5 -0 14.5 0 C15 0 15 0 17.7 0 C21.2 0.5 23 1.2 25.7 3.4 C28.3 7.8 29.1 11 29.1 16.1 C29.1 16.4 29.1 16.4 29.1 18 C29.1 20.2 29.1 22.3 29.1 24.5 C29.1 26 29.1 27.6 29.1 29.1 C29.1 33.3 29.1 37.5 29.1 41.7 C29.1 46.1 29.1 50.5 29.1 54.9 C29.1 62.3 29.1 69.6 29.1 77 C29.1 85.6 29.1 94.1 29.1 102.6 C29.1 109.9 29.1 117.2 29.1 124.6 C29.1 128.9 29.1 133.3 29.1 137.7 C29.1 141.8 29.1 145.9 29.1 150 C29.1 151.5 29.1 153 29.1 154.5 C29.1 156.6 29.1 158.7 29.1 160.7 C29.1 161.9 29.1 163 29.1 164.2 C28.5 168.8 26.9 172.1 23.7 175.4 C18.4 177.3 12.4 176.6 6.8 176.6 C5.6 176.7 4.5 176.7 3.3 176.7 C-8.2 176.8 -8.2 176.8 -12.3 173.4 C-16.5 166.6 -15.7 159.2 -15.7 151.4 C-15.7 149.9 -15.7 148.3 -15.7 146.8 C-15.7 142.7 -15.7 138.6 -15.7 134.4 C-15.7 130.1 -15.7 125.8 -15.7 121.4 C-15.7 114.2 -15.7 106.9 -15.7 99.6 C-15.7 91.2 -15.7 82.8 -15.7 74.4 C-15.7 67.2 -15.7 60 -15.7 52.7 C-15.7 48.4 -15.7 44.1 -15.7 39.8 C-15.7 35.8 -15.7 31.7 -15.7 27.7 C-15.7 26.2 -15.7 24.7 -15.7 23.2 C-15.8 9 -15.8 9 -12.3 3.4 C-8.2 0.6 -4.9 0 0 0 Z "  transform="translate(579.31640625,94.6015625)"/><path fill="#221f1f" d="M0 0 C6.1 4.9 11.4 10.3 16.5 16.1 C20.5 20.5 24.6 24.6 28.8 28.8 C33 33 37.1 37.2 41 41.8 C42.8 43.8 44.6 45.6 46.5 47.4 C53.7 54.4 60.4 61 65 70 C65.4 70.6 65.7 71.3 66.1 72 C69.6 79.6 69.2 89.6 66.4 97.4 C62.4 106 55.6 112.7 46.8 116.3 C37.6 118 28.9 118.1 21 112.6 C15 108 9.7 103 4.4 97.6 C3.5 96.7 2.6 95.9 1.7 95 C-0.1 93.1 -2 91.3 -3.8 89.4 C-6.6 86.6 -9.4 83.8 -12.2 80.9 C-14.1 79.1 -15.9 77.3 -17.7 75.5 C-18.5 74.7 -19.3 73.8 -20.2 73 C-24.5 68.7 -28.6 64.3 -32.6 59.7 C-34.5 57.5 -36.5 55.5 -38.6 53.5 C-47.6 44.6 -50.8 35.6 -51 23 C-50.4 15 -47.8 7.6 -41.9 2 C-29.4 -8.2 -13.5 -10.1 0 0 Z "  transform="translate(187,160)"/></svg>`;
 const LOGO_MARK=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 17 261 266"><path fill="#00961a" d="M0 0 C0.7 0 1.4 0 2.1 0 C11.3 0.3 19.3 1.8 28 5 C29.2 5.4 30.4 5.9 31.6 6.3 C48 12.5 61.5 21 75 32 C75.6 32.4 76.1 32.9 76.7 33.3 C96.7 49.5 112.3 78.7 115.7 104.2 C115.8 105.1 115.9 106 116 107 C116.1 108 116.2 108.9 116.3 109.9 C119.7 145.6 119.7 145.6 113 158 C109.8 159.6 107.4 159.9 104 159 C100.3 156.4 97.2 153.2 94 150 C93.6 149.6 93.6 149.6 91.4 147.5 C87.8 144 84.3 140.4 81.1 136.6 C75.3 129.9 68.8 123.7 62.5 117.5 C47.7 102.9 47.7 102.9 42.4 96.6 C32.4 85.1 19.1 74.6 3.5 73.1 C-16.5 72.1 -31.4 73.6 -47 87 C-47.6 87.5 -48.3 88 -48.9 88.5 C-58.6 96.9 -66 114.8 -67.2 127.4 C-67.7 144.8 -58.4 162.4 -47 175 C-46.1 176 -45.3 177 -44.4 178 C-38.2 184.7 -31.9 191.2 -25.3 197.6 C-22.3 200.6 -19.5 203.6 -16.8 206.8 C-13.1 210.9 -9.3 214.8 -5.4 218.6 C-4 220 -2.6 221.4 -1.2 222.8 C1.1 225 3.3 227.2 5.5 229.4 C7.6 231.5 9.8 233.7 12 235.8 C12.3 236.1 12.3 236.1 14 237.8 C21.5 245.2 21.5 245.2 22.5 250.6 C22 253 22 253 19.8 255.2 C14.5 258.6 8.8 258.2 2.7 258.2 C2.2 258.2 2.2 258.2 -0.1 258.2 C-2 258.2 -3.9 258.2 -5.8 258.2 C-8.7 258.2 -11.5 258.2 -14.4 258.2 C-16.3 258.2 -18.2 258.2 -20 258.2 C-20.9 258.2 -21.7 258.2 -22.6 258.3 C-33.6 258.2 -43 255.2 -53 250.9 C-54.3 250.3 -55.7 249.7 -57.1 249.1 C-68.7 244.3 -78.3 238 -88 230 C-88.5 229.6 -89.1 229.1 -89.6 228.7 C-96.6 222.8 -102.5 216.3 -108 209 C-108.7 208.2 -109.3 207.3 -110 206.5 C-131.8 178.1 -137 143.1 -133.4 108.2 C-127.5 73.3 -108 42.6 -79.4 22 C-55 5 -29.2 -0.6 0 0 Z "  transform="translate(142,22)"/><path fill="#221f1f" d="M0 0 C6.1 4.9 11.4 10.3 16.5 16.1 C20.5 20.5 24.6 24.6 28.8 28.8 C33 33 37.1 37.2 41 41.8 C42.8 43.8 44.6 45.6 46.5 47.4 C53.7 54.4 60.4 61 65 70 C65.4 70.6 65.7 71.3 66.1 72 C69.6 79.6 69.2 89.6 66.4 97.4 C62.4 106 55.6 112.7 46.8 116.3 C37.6 118 28.9 118.1 21 112.6 C15 108 9.7 103 4.4 97.6 C3.5 96.7 2.6 95.9 1.7 95 C-0.1 93.1 -2 91.3 -3.8 89.4 C-6.6 86.6 -9.4 83.8 -12.2 80.9 C-14.1 79.1 -15.9 77.3 -17.7 75.5 C-18.5 74.7 -19.3 73.8 -20.2 73 C-24.5 68.7 -28.6 64.3 -32.6 59.7 C-34.5 57.5 -36.5 55.5 -38.6 53.5 C-47.6 44.6 -50.8 35.6 -51 23 C-50.4 15 -47.8 7.6 -41.9 2 C-29.4 -8.2 -13.5 -10.1 0 0 Z "  transform="translate(187,160)"/></svg>`;
 const ic=p=>`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-const I={list:ic('<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>'),plus:ic('<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>'),chart:ic('<path d="M5 20v-9M12 20V4M19 20v-6"/>'),users:ic('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 5a3.5 3.5 0 010 7M21.5 20c0-2.6-1.4-4.6-3.5-5.5"/>'),out:ic('<path d="M9 4H5a1 1 0 00-1 1v14a1 1 0 001 1h4M16 8l4 4-4 4M20 12H9"/>'),menu:ic('<path d="M4 7h16M4 12h16M4 17h16"/>'),panel:ic('<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/>'),search:ic('<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>'),edit:ic('<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>'),note:ic('<path d="M5 4h14v12l-5 5H5z"/><path d="M14 21v-5h5"/>'),x:ic('<path d="M6 6l12 12M18 6L6 18"/>')};
+const I={list:ic('<path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h.01M4 12h.01M4 18h.01"/>'),plus:ic('<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>'),chart:ic('<path d="M5 20v-9M12 20V4M19 20v-6"/>'),users:ic('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M17 5a3.5 3.5 0 010 7M21.5 20c0-2.6-1.4-4.6-3.5-5.5"/>'),out:ic('<path d="M9 4H5a1 1 0 00-1 1v14a1 1 0 001 1h4M16 8l4 4-4 4M20 12H9"/>'),menu:ic('<path d="M4 7h16M4 12h16M4 17h16"/>'),panel:ic('<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/>'),search:ic('<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>'),edit:ic('<path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/>'),note:ic('<path d="M5 4h14v12l-5 5H5z"/><path d="M14 21v-5h5"/>'),x:ic('<path d="M6 6l12 12M18 6L6 18"/>'),grid:ic('<rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/>'),check:ic('<path d="M5 12l5 5 9-10"/>')};
 
 const PRICE={MINI:{pre:115000,post:0,total:165000},PRO:{pre:250000,post:50000,total:350000},Lite:{pre:150000,post:50000,total:250000}};
 const ADV=50000,STAT=["Order received","Shipped","Installed"],INC=["Credited","Pending"];
@@ -184,7 +242,7 @@ const SC={"Order received":"amber","Shipped":"blue","Installed":"green"},IC={"Cr
 let recov=/type=recovery/.test(location.hash);
 const sb=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 sb.auth.onAuthStateChange(ev=>{if(ev==="PASSWORD_RECOVERY"){recov=true;me=null;render()}});
-let me=null,O=[],U=[],tab="orders",msg="",rt="model",fM="",fMo="",le="",oq="",os="",open=false,col=false,fp=false,msgOk=false;
+let me=null,O=[],U=[],tab="dash",msg="",rt="model",fM="",fMo="",le="",oq="",os="",open=false,col=false,fp=false,msgOk=false,ov="table";
 if(/error_code=otp_expired|error_description=/.test(location.hash)){fp=true;msg="That reset link has expired. Please request a new one."}
 try{col=localStorage.getItem("qp_col")==="1"}catch(e){}
 const mob=()=>innerWidth<=880;
@@ -222,12 +280,13 @@ function render(){
  const m=`<p class="msg ${msgOk?"okm":""}">${esc(msg)}</p>`;
  if(recov)card=`<h3>Set a new password</h3><label>New password<input id="np1" type="password" autocomplete="new-password"></label><br><label>Confirm password<input id="np2" type="password" autocomplete="new-password"></label>${m}<button class="p wide" id="rs">Update password</button>`;
  else if(fp)card=`<h3>Reset your password</h3><p class="mu small" style="margin:-4px 0 14px">Enter your email and we will send you a reset link.</p><label>Email<input id="lu" type="email" value="${esc(le)}" placeholder="name@company.com" autocomplete="username"></label>${m}<button class="p wide" id="fs">Send reset link</button><p class="small" style="text-align:center;margin:14px 0 0"><button type="button" class="lk" id="fb">Back to sign in</button></p>`;
- else card=`<label>Email<input id="lu" type="email" value="${esc(le)}" placeholder="name@company.com" autocomplete="username"></label><br>
+ else card=`<h2 class="wt">Welcome back</h2><p class="mu small" style="margin:2px 0 16px">Sign in to your QwikPrint account.</p><label>Email<input id="lu" type="email" value="${esc(le)}" placeholder="name@company.com" autocomplete="username"></label><br>
  <label>Password<div class="pw"><input id="lp" type="password" placeholder="Enter your password" autocomplete="current-password"><button type="button" id="sp">Show</button></div></label>
  <div style="text-align:right;margin-top:8px"><button type="button" class="lk small" id="fpb">Forgot password?</button></div>${m}<button class="p wide" id="lg">Sign in</button>
  <p class="mu small" style="text-align:center;margin:14px 0 0">Need access? Ask your admin to add you.</p>`;
- a.innerHTML=`<div class="lw"><div class="lt">${LOGO_FULL}<button class="o sm" tabindex="-1">Franchise portal</button></div>
- <div class="lb"><h1>Franchise orders,<span>tracked end to end.</span></h1><p>Sign in to manage bookings, payments, installations and incentives.</p><div class="card">${card}</div></div></div>`;
+ a.innerHTML=`<div class="sp2"><section class="hero2"><div class="h2in"><div class="lg">${LOGO_FULL}</div><h1>Franchise orders,<span>tracked end to end.</span></h1>
+ <ul><li><i>${I.check}</i>Bookings, payments and installations in one place</li><li><i>${I.check}</i>Advance and balance tracked for every machine</li><li><i>${I.check}</i>Status and incentive visible for each order</li></ul></div><div class="wm">${LOGO_MARK}</div></section>
+ <section class="fm2"><div class="fi"><div class="card">${card}</div></div></section></div>`;
  const enter=(el,fn)=>{if(el)el.onkeydown=e=>{if(e.key==="Enter")fn()}};
  if(recov){$("#rs").onclick=setPw;enter($("#np2"),setPw)}
  else if(fp){$("#fs").onclick=sendReset;enter($("#lu"),sendReset);$("#fb").onclick=()=>{fp=false;msg="";msgOk=false;render()}}
@@ -235,8 +294,8 @@ function render(){
   $("#sp").onclick=()=>{const t=$("#lp").type==="password";$("#lp").type=t?"text":"password";$("#sp").textContent=t?"Hide":"Show"}}
  return}
  const adm=me.role==="admin",name=dn(me.name,me.email);
- const nav=[["orders","Orders",I.list],["new","New order",I.plus]].concat(adm?[["reports","Reports",I.chart],["users","Users",I.users]]:[]);
- const TT={orders:["Orders",adm?"Every franchise order, payment and status in one place.":"Your franchise orders, payments and status."],new:["New order","Record a new booking. The ₹50,000 advance is logged automatically."],reports:["Reports","Summaries by model and month, ready to export."],users:["Users","Manage who can sign in and place orders."]};
+ const nav=[["dash","Dashboard",I.grid],["orders","Orders",I.list],["new","New order",I.plus]].concat(adm?[["reports","Reports",I.chart],["users","Users",I.users]]:[]);
+ const TT={dash:["Hello, "+name.split(" ")[0],"Here is how your franchise orders are doing."],orders:["Orders",adm?"Every franchise order, payment and status in one place.":"Your franchise orders, payments and status."],new:["New order","Record a new booking. The ₹50,000 advance is logged automatically."],reports:["Reports","Summaries by model and month, ready to export."],users:["Users","Manage who can sign in and place orders."]};
  a.innerHTML=`<div class="shell ${col&&!mob()?"col":""} ${open?"open":""}">
  <aside class="side"><div class="sh"><span class="lf">${LOGO_FULL}</span><span class="lm">${LOGO_MARK}</span><button class="ib" id="tg" title="Toggle menu" aria-label="Toggle menu">${I.panel}</button></div>
  <div class="me"><span class="av">${esc(name.charAt(0).toUpperCase())}</span><div class="mi"><b>${esc(name)}</b><small>${esc(me.email)}</small><em>${adm?"Admin":"User"}</em></div></div>
@@ -244,20 +303,21 @@ function render(){
  <button class="out" id="lo" title="Sign out">${I.out}<span class="lbl">Sign out</span></button></aside>
  <div class="ov" id="ov"></div>
  <main class="main"><div class="mtop"><button class="ib" id="mt" aria-label="Open menu">${I.menu}</button>${LOGO_FULL}</div>
- <div class="ph"><h1>${TT[tab][0]}</h1><p>${TT[tab][1]}</p></div><div id="v"></div></main></div>`;
+ <div class="ph"><div><h1>${TT[tab][0]}</h1><p>${TT[tab][1]}</p></div>${tab==="new"?"":`<button class="p" id="qn">${I.plus}New order</button>`}</div><div id="v"></div></main></div>`;
  $("#tg").onclick=()=>{if(mob())open=false;else{col=!col;try{localStorage.setItem("qp_col",col?"1":"0")}catch(e){}}render()};
  $("#mt").onclick=()=>{open=true;render()};
+ if($("#qn"))$("#qn").onclick=()=>{tab="new";open=false;render()};
  $("#ov").onclick=()=>{open=false;render()};
  $("#lo").onclick=async()=>{await sb.auth.signOut();me=null;msg="";open=false;render()};
  a.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>{tab=b.dataset.t;msg="";open=false;render()});
- ({orders:vOrders,new:vNew,reports:vReports,users:vUsers})[tab]();
+ ({dash:vDash,orders:vOrders,new:vNew,reports:vReports,users:vUsers})[tab]();
 }
 async function login(){
  le=$("#lu").value.trim();const pw=$("#lp").value;
  await busy("Signing you in",async()=>{
   const {error}=await sb.auth.signInWithPassword({email:le,password:pw});
   if(error){msg="Wrong email or password.";msgOk=false;return}
-  msg="";msgOk=false;tab="orders";await boot();
+  msg="";msgOk=false;tab="dash";await boot();
  });
  render();
 }
@@ -276,26 +336,41 @@ async function setPw(){
  await busy("Updating password",async()=>{const {error}=await sb.auth.updateUser({password:x});if(error)err=error.message});
  if(err){msg=err;msgOk=false;return render()}
  recov=false;try{history.replaceState(null,"",location.pathname)}catch(e){}
- msg="";msgOk=false;tab="orders";await boot();
+ msg="";msgOk=false;tab="dash";await boot();
 }
 async function upd(id,patch){
  const {error}=await sb.from("orders").update(patch).eq("id",id);
  if(error)alert("Could not save: "+error.message);
  await load();vOrders();
 }
+function vDash(){
+ const now=new Date(),ks=[];
+ for(let i=5;i>=0;i--){const x=new Date(now.getFullYear(),now.getMonth()-i,1);ks.push(x.getFullYear()+"-"+String(x.getMonth()+1).padStart(2,"0"))}
+ const cnt=ks.map(k=>O.filter(o=>o.booked.slice(0,7)===k).length),mx=Math.max(...cnt,1);
+ const mn=k=>new Date(k+"-01T00:00:00").toLocaleDateString("en-IN",{month:"short"});
+ const tv=O.reduce((s,o)=>s+o.total,0),tp=O.reduce((s,o)=>s+o.paid,0),pct=tv?Math.round(tp/tv*100):0;
+ const recent=O.slice(0,5);
+ $("#v").innerHTML=`${stats(O)}<div class="dg2"><div class="card"><h3>Orders in the last 6 months</h3><div class="col6">${ks.map((k,i)=>`<div class="cb"><b>${cnt[i]}</b><div class="bw"><i style="height:${cnt[i]/mx*100}%"></i></div><span>${mn(k)}</span></div>`).join("")}</div></div>
+ <div class="card"><h3>Order pipeline</h3>${STAT.map(s=>{const n=O.filter(o=>o.status===s).length;return`<div class="pr"><span class="chip ${SC[s]}">${s}</span><div class="bt"><i style="width:${O.length?n/O.length*100:0}%"></i></div><b>${n}</b></div>`}).join("")}
+ <h3 style="margin-top:22px">Payments collected</h3><div class="bt big"><i style="width:${pct}%"></i></div><p class="mu small" style="margin:8px 0 0">${inr(tp)} of ${inr(tv)} (${pct}%)</p></div></div>
+ <div class="card"><h3>Recent orders</h3>${recent.length?`<div class="tw"><table><thead><tr><th>Franchise location</th><th>Model</th><th class="n">Machines</th><th class="n">Total</th><th class="n">Payment paid</th><th>Status</th></tr></thead><tbody>
+ ${recent.map(o=>`<tr class="rw" data-row="${o.id}"><td><span class="t1">${esc(o.franchise)}</span><span class="t2">${esc(o.owner)}${o.city?", "+esc(o.city):""}</span></td><td><span class="chip">${o.model}</span></td><td class="n">${o.machines||1}</td><td class="n">${inr(o.total)}</td><td class="n ok">${inr(o.paid)}</td><td><span class="chip ${SC[o.status]}">${o.status}</span></td></tr>`).join("")}</tbody></table></div>`:`<p class="mu">No orders yet. Click New order to record the first booking.</p>`}</div>`;
+ document.querySelectorAll("[data-row]").forEach(r=>r.onclick=()=>showOrder(r.dataset.row));
+}
 function vOrders(){
  $("#v").innerHTML=`${stats(O)}<div class="card"><div class="tb"><div class="sbox">${I.search}<input id="oq" placeholder="Search franchise, owner, phone, city or user" value="${esc(oq)}" aria-label="Search orders"></div>
- <select id="os" aria-label="Filter by status"><option value="">All statuses</option>${STAT.map(x=>`<option ${x===os?"selected":""}>${x}</option>`).join("")}</select><span class="mu cnt" id="oc"></span></div>
+ <select id="os" aria-label="Filter by status"><option value="">All statuses</option>${STAT.map(x=>`<option ${x===os?"selected":""}>${x}</option>`).join("")}</select><div class="seg"><button data-v="table" class="${ov==="table"?"on":""}">Table</button><button data-v="cards" class="${ov==="cards"?"on":""}">Cards</button></div><span class="mu cnt" id="oc"></span></div>
  <div id="ot"></div><p class="mu small" style="margin:14px 0 0">Click any row to see the full details and notes. To record a payment, type the amount received under Balance due and click Add. Use a minus amount to correct a mistake.</p></div>`;
  $("#oq").oninput=e=>{oq=e.target.value;drawOrders()};
  $("#os").onchange=e=>{os=e.target.value;drawOrders()};
+ document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{ov=b.dataset.v;vOrders()});
  drawOrders();
 }
 function drawOrders(){
  const adm=me.role==="admin",q=oq.toLowerCase();
  const L=O.filter(o=>(!os||o.status===os)&&(!q||[o.franchise,o.owner,o.phone,o.city,who(o)].join(" ").toLowerCase().includes(q)));
  $("#oc").textContent=L.length+" of "+O.length+" orders";
- $("#ot").innerHTML=L.length?`<div class="tw"><table><thead><tr><th>S.No</th><th>Franchise location</th><th>Model</th><th class="n">Machines</th>${adm?"<th>User</th>":""}<th>Booked</th><th>Install date</th><th class="n">Total</th><th class="n">Payment paid</th><th>Balance due</th><th>Status</th><th>Incentive</th><th></th></tr></thead><tbody>
+ $("#ot").innerHTML=L.length&&ov==="cards"?cardsHTML(L,adm):L.length?`<div class="tw"><table><thead><tr><th>S.No</th><th>Franchise location</th><th>Model</th><th class="n">Machines</th>${adm?"<th>User</th>":""}<th>Booked</th><th>Install date</th><th class="n">Total</th><th class="n">Payment paid</th><th>Balance due</th><th>Status</th><th>Incentive</th><th></th></tr></thead><tbody>
  ${L.map((o,i)=>`<tr class="rw" data-row="${o.id}"><td class="idc">${i+1}</td><td><span class="t1">${esc(o.franchise)}${o.notes?`<span class="nt" title="Has a note">${I.note}</span>`:""}</span><span class="t2">${esc(o.owner)}, ${esc(o.phone)}${o.city?", "+esc(o.city):""}</span></td><td><span class="chip">${o.model}</span></td><td class="n">${o.machines||1}</td>${adm?`<td>${esc(who(o))}</td>`:""}<td>${fmt(o.booked)}</td>
  <td><input type="date" data-o="${o.id}" data-f="install_date" value="${o.install_date||""}" aria-label="Install date order ${i+1}"></td>
  <td class="n">${inr(o.total)}</td><td class="n ok">${inr(o.paid)}</td>
@@ -312,7 +387,19 @@ function drawOrders(){
   upd(o.id,{paid:np});
  });
  document.querySelectorAll("[data-e]").forEach(b=>b.onclick=e=>{e.stopPropagation();editOrder(b.dataset.e)});
- document.querySelectorAll("tr[data-row]").forEach(r=>r.onclick=e=>{if(e.target.closest("input,select,button,textarea,label"))return;showOrder(r.dataset.row)});
+ document.querySelectorAll("[data-row]").forEach(r=>r.onclick=e=>{if(e.target.closest("input,select,button,textarea,label"))return;showOrder(r.dataset.row)});
+}
+function cardsHTML(L,adm){
+ return `<div class="cg">${L.map((o,i)=>{const pc=o.total?Math.round(o.paid/o.total*100):0,n=o.machines||1;return`<div class="oc" data-row="${o.id}">
+ <div class="oh"><span class="idc">#${i+1}</span><button class="ib s" data-e="${o.id}" title="Edit order" aria-label="Edit order ${i+1}">${I.edit}</button></div>
+ <h4>${esc(o.franchise)}${o.notes?`<span class="nt" title="Has a note">${I.note}</span>`:""}</h4>
+ <p class="mu small" style="margin:2px 0 10px">${esc(o.owner)}, ${esc(o.phone)}${o.city?", "+esc(o.city):""}${adm?", by "+esc(who(o)):""}</p>
+ <div class="om"><span class="chip">${o.model}</span><span class="chip">${n} machine${n>1?"s":""}</span></div>
+ <div class="bt big"><i style="width:${pc}%"></i></div>
+ <div class="of"><span>Paid<b class="ok">${inr(o.paid)}</b></span><span style="text-align:right">Balance due<b class="${bal(o)>0?"warn":"ok"}">${bal(o)>0?inr(bal(o)):"Paid in full"}</b></span></div>
+ ${bal(o)>0?`<div class="pay"><input type="number" data-p="${o.id}" placeholder="Amount" aria-label="Amount received order ${i+1}"><button class="p sm" data-a="${o.id}">Add</button></div>`:""}
+ <label class="il">Install date<input type="date" data-o="${o.id}" data-f="install_date" value="${o.install_date||""}" aria-label="Install date order ${i+1}"></label>
+ <div class="oc2"><select class="sp ${SC[o.status]}" data-o="${o.id}" data-f="status" aria-label="Status order ${i+1}">${opts(STAT,o.status)}</select>${adm?`<select class="sp ${IC[o.incentive]}" data-o="${o.id}" data-f="incentive" aria-label="Incentive order ${i+1}">${opts(INC,o.incentive)}</select>`:`<span class="chip ${IC[o.incentive]}">${o.incentive}</span>`}</div></div>`}).join("")}</div>`;
 }
 function modal(h){const m=$("#mdl");m.innerHTML=`<div class="mc" role="dialog" aria-modal="true">${h}</div>`;m.classList.add("on");m.onclick=e=>{if(e.target===m)closeM()};const x=$("#mx");if(x)x.onclick=closeM}
 function closeM(){const m=$("#mdl");m.classList.remove("on");m.innerHTML=""}
@@ -338,10 +425,11 @@ function formHTML(p,o){
 function wireForm(p,isNew,o){
  let touched=!isNew;const E=i=>$("#"+p+i);
  const sync=()=>{const m=E("md").value,c=m==="Custom",n=Math.max(1,Math.floor(+E("mc").value)||1);E("tt").readOnly=!c;if(!c)E("tt").value=PRICE[m].total*n;
-  E("hint").textContent=isNew?"Advance recorded on saving: "+inr(ADV*n)+" (₹50,000 per machine).":"Payment received so far: "+inr(o.paid)+". Record more payments from the Orders table."};
- E("md").oninput=E("mc").oninput=sync;sync();
- E("idt").oninput=()=>{touched=true};
- E("bd").oninput=()=>{if(!touched&&E("bd").value)E("idt").value=addD(E("bd").value,25)};
+  E("hint").textContent=isNew?"Advance recorded on saving: "+inr(ADV*n)+" (₹50,000 per machine).":"Payment received so far: "+inr(o.paid)+". Record more payments from the Orders table.";
+  const S=E("sum");if(S){const tot=+E("tt").value||0,adv=ADV*n;S.innerHTML=`<h3>Order summary</h3><div class="sr"><span>Model</span><b>${m} × ${n}</b></div><div class="sr"><span>Total price</span><b>${inr(tot)}</b></div><div class="sr"><span>Advance recorded</span><b class="ok">${inr(adv)}</b></div><div class="sr"><span>Balance after advance</span><b class="warn">${inr(Math.max(tot-adv,0))}</b></div><div class="sr"><span>Install date</span><b>${fmt(E("idt").value)||"-"}</b></div>`}};
+ E("md").oninput=E("mc").oninput=E("tt").oninput=sync;sync();
+ E("idt").oninput=()=>{touched=true;sync()};
+ E("bd").oninput=()=>{if(!touched&&E("bd").value)E("idt").value=addD(E("bd").value,25);sync()};
 }
 function readForm(p){
  const g=i=>$("#"+p+i).value.trim(),m=g("md"),n=Math.floor(+g("mc")),fx=PRICE[m];
@@ -367,7 +455,7 @@ function editOrder(id){
  };
 }
 function vNew(){
- $("#v").innerHTML=`<div class="card" style="max-width:900px">${formHTML("n")}<p class="msg" id="er"></p><button class="p" id="sv">Save order</button></div>`;
+ $("#v").innerHTML=`<div class="nl"><div class="card">${formHTML("n")}<p class="msg" id="er"></p><button class="p" id="sv">Save order</button></div><aside class="card sums" id="nsum"></aside></div>`;
  wireForm("n",true);
  $("#sv").onclick=async()=>{
   const r=readForm("n"),er=t=>$("#er").textContent=t;
@@ -391,13 +479,14 @@ function vReports(){
  const mlab=k=>new Date(k+"-01T00:00:00").toLocaleDateString("en-IN",{month:"short",year:"numeric"});
  const F=O.filter(o=>(!fM||o.model===fM)&&(!fMo||o.booked.slice(0,7)===fMo));
  const T={model:["By model",HD("Model"),grp(F,o=>o.model,k=>k)],month:["By month",HD("Month"),grp(F,o=>o.booked.slice(0,7),mlab,(a,b)=>a<b?-1:1)]};
- const cur=T[rt],rows=cur[2];
+ const cur=T[rt],rows=cur[2],body=rows.slice(0,-1),bm=Math.max(...body.map(r=>r[3]),1);
+ const bars=body.map(r=>`<div class="br"><span>${esc(r[0])}</span><div class="bt big stk"><i class="vl" style="width:${r[3]/bm*100}%"></i><i class="pd" style="width:${r[4]/bm*100}%"></i></div><b>${inr(r[3])}</b></div>`).join("");
  $("#v").innerHTML=`${stats(F)}<div class="card"><div class="g">
  <label>Model<select id="fm"><option value="">All models</option>${["MINI","PRO","Lite","Custom"].map(x=>`<option ${x===fM?"selected":""}>${x}</option>`).join("")}</select></label>
  <label>Month<select id="fmo"><option value="">All months</option>${months.map(k=>`<option value="${k}" ${k===fMo?"selected":""}>${mlab(k)}</option>`).join("")}</select></label></div>
  <div style="margin-top:16px"><button class="p" id="ex">Export to Excel (all tabs) &#8599;</button></div></div>
  <div class="seg">${Object.keys(T).map(k=>`<button data-r="${k}" class="${rt===k?"on":""}">${T[k][0]}</button>`).join("")}</div>
- <div class="card"><h3>${cur[0]}</h3>${rows.length?`<div class="tw"><table><thead><tr>${cur[1].map((h,j)=>`<th class="${j?"n":""}">${h}</th>`).join("")}</tr></thead><tbody>
+ <div class="card"><h3>${cur[0]}</h3>${rows.length?`<p class="lgd">Light bar: order value. Dark bar: payment paid.</p><div class="bars">${bars}</div><div class="tw"><table><thead><tr>${cur[1].map((h,j)=>`<th class="${j?"n":""}">${h}</th>`).join("")}</tr></thead><tbody>
  ${rows.map((r,i)=>`<tr class="${i===rows.length-1?"tot":""}">${r.map((v,j)=>`<td class="${j?"n":"t1"}">${j>2&&j<6?inr(v):esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`:`<p class="mu">No orders match these filters.</p>`}</div>`;
  $("#fm").onchange=e=>{fM=e.target.value;vReports()};
  $("#fmo").onchange=e=>{fMo=e.target.value;vReports()};
@@ -414,9 +503,10 @@ function vReports(){
  };
 }
 function vUsers(){
- $("#v").innerHTML=`<div class="card"><h3>Team members (${U.length})</h3><div class="tw"><table><thead><tr><th>Name</th><th>Email</th><th>Role</th><th class="n">Orders</th><th>Status</th><th></th></tr></thead><tbody>
- ${U.map(u=>`<tr><td><input data-n="${u.id}" value="${esc(dn(u.name,u.email))}" aria-label="Name"></td><td>${esc(u.email)}</td><td><span class="chip ${u.role==="admin"?"blue":""}">${u.role==="admin"?"Admin":"User"}</span></td><td class="n">${O.filter(o=>o.created_by===u.id).length}</td><td><span class="chip ${u.active?"green":"red"}">${u.active?"Active":"Switched off"}</span></td><td>${u.id===me.id?"":`<button class="o sm" data-d="${u.id}" data-a="${u.active}">${u.active?"Switch off":"Switch on"}</button>`}</td></tr>`).join("")}</tbody></table></div>
- <p class="mu small" style="margin:12px 0 0">Change a name in the box and click outside it to save.</p></div>
+ $("#v").innerHTML=`<div class="card"><h3>Team members (${U.length})</h3><div class="ug">${U.map(u=>`<div class="uc"><div class="uh"><span class="av">${esc(dn(u.name,u.email).charAt(0).toUpperCase())}</span><div style="min-width:0;flex:1"><input data-n="${u.id}" value="${esc(dn(u.name,u.email))}" aria-label="Name"><small class="mu" style="word-break:break-all">${esc(u.email)}</small></div></div>
+ <div class="ub"><span class="chip ${u.role==="admin"?"blue":""}">${u.role==="admin"?"Admin":"User"}</span><span class="chip ${u.active?"green":"red"}">${u.active?"Active":"Switched off"}</span><span class="mu small">${(c=>c+(c===1?" order":" orders"))(O.filter(o=>o.created_by===u.id).length)}</span></div>
+ ${u.id===me.id?"":`<button class="o sm" data-d="${u.id}" data-a="${u.active}">${u.active?"Switch off":"Switch on"}</button>`}</div>`).join("")}</div>
+ <p class="mu small" style="margin:14px 0 0">Change a name in the box and click outside it to save.</p></div>
  <div class="card" style="max-width:900px"><h3>Add a user</h3><div class="g"><label>Name<input id="nn"></label><label>Email<input id="nu" type="email"></label><label>Password (6+ characters)<input id="np"></label></div><p class="msg" id="er">${esc(msg)}</p><button class="p" id="au">Add user</button></div>`;
  document.querySelectorAll("[data-n]").forEach(i=>i.onchange=async()=>{
   const n=i.value.trim();if(!n)return;
